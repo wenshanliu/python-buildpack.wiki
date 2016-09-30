@@ -14,9 +14,9 @@ For ghostscript, following these steps:
 - Package the Ghostscript output directory into a tar.gz file and put it into the top level directory of the buildpack. The package has gs executable file under folder bin, and libraries under share/ghostscript/9.19/lib.
 - In buildpack, under folder bin/steps, create a file ghostscript which unpack the tar.gz file into our installation directory.
 
-    mkdir -p $INSTALL_DIR
+     mkdir -p $INSTALL_DIR
 
-    tar -zxvf $ROOT_DIR/$GS_TGZ -C $INSTALL_DIR
+     tar -zxvf $ROOT_DIR/$GS_TGZ -C $INSTALL_DIR
 
 Then set the environment for running ghostscript by creating a gs.sh under ./profile/.d. 
 
