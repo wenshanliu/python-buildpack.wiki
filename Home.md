@@ -3,9 +3,9 @@ For pdf2htmlEx, refer tohttps://github.com/LeoKotschenreuther/python-pdf2htmlEX-
 For ghostscript, following these steps:
 - Use Docker to make a container with Ubuntu 14.04 system which is the same as Cloud Foundry.
 - Install ghostscript in the Ubuntu docker container. 
-  Don't run 'sudo apt-get install ghostscript', you'll only get older version, which is 9.10 as of now. Download the newer version of ghostscript source from http://www.ghostscript.com/download/gsdnld.html. In current example, we use 9.19 version ghostscript-9.19.tar.gz. Unzip the file and run the following command to install it to a custom directory.
+Don't run 'sudo apt-get install ghostscript', you'll only get older version, which is 9.10 as of now. Download the newer version of ghostscript source from http://www.ghostscript.com/download/gsdnld.html. In current example, we use 9.19 version ghostscript-9.19.tar.gz. Unzip the file and run the following command to install it to a custom directory.
 
-    ./configure --prefix=<OUTPUT_DIR>
+    ./configure --prefix=$OUTPUT_DIR
 
     make
 
